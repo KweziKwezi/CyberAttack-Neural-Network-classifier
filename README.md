@@ -2,9 +2,7 @@
 
 A neural network that classifies network requests as **attack** or **benign**, with a Streamlit app for single-request and batch predictions.
 
-[![Streamlit App](https://cyberattack-neural-network-classifier-cmnwbfrwbsgmgg8rdkpaby.streamlit.app/)
-
-
+App Demo =  (https://cyberattack-neural-network-classifier-cmnwbfrwbsgmgg8rdkpaby.streamlit.app/)
 
 
 ## Table of contents
