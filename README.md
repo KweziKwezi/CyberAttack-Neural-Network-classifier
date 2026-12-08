@@ -106,7 +106,7 @@ Evaluated on the held-out test set (2,000 rows: 1,920 benign, 80 attacks) at a 0
 | **Actual benign** | 1,642 | 278 |
 | **Actual attack** | 27 | 53 |
 
-**How to read this**
+
 
 - The model ranks attacks well above benign traffic (ROC-AUC 0.84, close to the validation AUC of about 0.86), so it is learning real signal and is not just memorizing.
 - At the default threshold it catches about two thirds of attacks but raises roughly five false alarms for every real attack found. Treat its output as "needs review", not as a verdict.
@@ -167,11 +167,4 @@ The decision threshold is set by `THRESHOLD` at the top of `app.py` (default 0.5
 └── README.md
 ```
 
-## Possible improvements
 
-- Choose the decision threshold on the validation set, based on how costly a missed attack is compared with a false alarm.
-- Compare against tree-based models (for example a random forest or gradient boosting), which often match or beat neural networks on small tabular data.
-- Use stratified k-fold cross-validation for a more stable performance estimate.
-- Add multi-class classification to predict the attack type.
-- Test on real traffic data (for example CIC-IDS2017) and add behavioral features such as per-source request counts over time windows.
-- Add model explainability (SHAP or permutation importance) to show which features drive each prediction.
